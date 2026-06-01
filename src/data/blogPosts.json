@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "The Future of Farming: How Drones Are Changing Agriculture",
+    "excerpt": "Drone technology is no longer a futuristic concept; it's a present-day reality transforming how we farm...",
+    "src": "/leher1.png",
+    "author": "Jasmine",
+    "date": "October 26, 2023",
+    "category": "Technology"
+  },
+  {
+    "id": 2,
+    "title": "5 Ways Precision Spraying Boosts Crop Yield",
+    "excerpt": "Discover how targeted application of nutrients and pesticides can lead to healthier crops and bigger harvests.",
+    "src": "/leher2.png",
+    "author": "Muneeb Ahmed",
+    "date": "October 15, 2023",
+    "category": "Farming Tips"
+  },
+  {
+    "id": 3,
+    "title": "Becoming a Drone Entrepreneur: A Step-by-Step Guide",
+    "excerpt": "Thinking of starting your own agricultural drone business? Here's what you need to know to get started.",
+    "src": "/leher3.png",
+    "author": "Saif Ali Abroo",
+    "date": "September 28, 2023",
+    "category": "Business"
+  },
+  {
+    "id": 4,
+    "title": "Understanding DGCA Regulations for Drone Pilots in India",
+    "excerpt": "Navigating the legal landscape is crucial for any aspiring drone pilot. We break down the key regulations.",
+    "src": "/leher4.png",
+    "author": "Fasih Raza",
+    "date": "September 10, 2023",
+    "category": "Regulations"
+  },
+  {
+    "id": 5,
+    "title": "Water Conservation in Agriculture: The Role of Drones",
+    "excerpt": "With water scarcity being a major concern, learn how drones help in conserving this precious resource.",
+    "src": "/leher5.png",
+    "author": "Koshar Siddiqui",
+    "date": "August 22, 2023",
+    "category": "Sustainability"
+  },
+  {
+    "id": 6,
+    "title": "Case Study: A Farmer's Success with Leher's Services",
+    "excerpt": "Read the inspiring story of how one of our farmer partners doubled their profit margin in a single season.",
+    "src": "/leher6.png",
+    "author": "Leher Team",
+    "date": "August 5, 2023",
+    "category": "Success Stories"
+  }
+]
